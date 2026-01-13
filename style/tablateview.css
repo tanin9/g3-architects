@@ -1,7 +1,12 @@
-@media screen and (max-width: 576px) {
-    .navbar, .nav-links
-    {
+@media screen and (min-width: 576px) and (max-width: 992px) {
+
+    
+    .teams {
         flex-direction: column;
+    }
+
+    .our-features{
+        margin: 50px auto;
     }
 
 }
