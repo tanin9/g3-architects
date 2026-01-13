@@ -2,16 +2,37 @@
 
     .navbar,
     .nav-links,
-    .teams {
+    .features,
+    .teams{
         flex-direction: column;
     }
 
-    .team-img-container {
+    .team-img-container,
+    .facts-container,
+    .sponsor-company  {
         grid-template-columns: repeat(1, 1fr);
     }
 
-    .our-features{
+    .our-features {
         margin-left: 20px;
     }
+
+    
+    .facts-container {
+        justify-items: center;
+        gap: 24px;
+    }
+   
+    .sponsor-company {
+        justify-items: center;
+        gap: 50px;
+    }
+.featured-architect img{
+    width: 100%;
+}
+#experience-badge{
+    margin-top: 20px;
+    margin-left: 20px;
+}
 
 }
